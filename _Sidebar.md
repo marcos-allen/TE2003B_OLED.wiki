@@ -1,0 +1,6 @@
+### [1. Descripción](https://github.com/marcos-allen/TE2003B_GPIO/wiki#descripci%C3%B3n)
+### [2. Metodología](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Metodolog%C3%ADa)
+### [3. Conexiones de hardware](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Conexiones-de-los-elementos)
+### [4. Código empleado](https://github.com/marcos-allen/TE2003B_GPIO/wiki/C%C3%B3digo-empleado)
+### [5. Resultados](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Resultados)
+### [6. Conclusiones](https://github.com/marcos-allen/TE2003B_GPIO/wiki/Conclusiones)
