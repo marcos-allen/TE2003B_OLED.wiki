@@ -6,7 +6,7 @@ La metodología que se usó en este proyecto fue la siguiente:
    - Se instalarán las herramientas necesarias en la Raspberry Pi  (por ejemplo, para el uso de Python con `pyserial`<sub>1</sub>  se utiliza ``` pip install pyserial ```).
 
 2. **Conexión física de los dispositivos:**
-   - Se conectará la pantalla OLED con el Arduino a la Raspberry Pi utilizando jumpers con los pines designados para I2C.
+   - Se conectará la pantalla OLED a la Raspberry Pi utilizando jumpers con los pines designados para I2C.
 
 3. **Lectura de datos en la Raspberry Pi 4:**
    - Se desarrollará el código en Python para enviar los mensajes por I2C a la pantalla OLED.
