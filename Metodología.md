@@ -45,7 +45,7 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 - El comando para ejecutar el script de Python:
      ```$ python oled.py```
 - Se necesita acceso a la terminal donde se ejecutará el programa.
-- Se debe garantizar que la resolución de la pantalla OLED sea de 128x64 píxeles y que sea compatible con la librería ``adafruit_ssd1306 ```.
+- Se debe garantizar que la resolución de la pantalla OLED sea de 128x64 píxeles y que sea compatible con la librería `adafruit_ssd1306 `.
 ---
 ### Especificaciones del sistema
 
