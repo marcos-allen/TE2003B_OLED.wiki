@@ -3,7 +3,7 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 1. **Preparación del entorno de trabajo:**
    - Se verificará que Raspberry Pi 4 estuviera correctamente alimentada y funcional.
-   - Se instalarán las herramientas necesarias en la Raspberry Pi  (por ejemplo, para el uso de Python con `pyserial`<sub>1</sub>  se utiliza ``` pip install pyserial ```).
+   - Se instalarán las herramientas necesarias en la Raspberry Pi  (por ejemplo, para el uso de Python con `PIL`<sub>1</sub>  se utiliza ``` pip install pillow ```).
 
 2. **Conexión física de los dispositivos:**
    - Se conectará la pantalla OLED a la Raspberry Pi utilizando jumpers con los pines designados para I2C.
